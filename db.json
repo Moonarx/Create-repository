@@ -1,0 +1,326 @@
+{
+  "users": [
+    {
+      "login": "admin",
+      "password": "123456",
+      "email": "sobaka@mail.ru",
+      "phone": "79109292515",
+      "studentID": "admin",
+      "role": "admin",
+      "position": "Администратор",
+      "name": "Ива́н Ви́кторович Дмитрие́нко",
+      "groups": [
+        "Группа А",
+        "Группа Б",
+        "Группа В"
+      ]
+    },
+    {
+      "login": "teacher1",
+      "password": "qwerty",
+      "email": "sobaka@mail.ru",
+      "phone": "79109292516",
+      "studentID": "employee",
+      "role": "employee",
+      "position": "Преподаватель",
+      "name": "Анна Сидорова",
+      "groups": [
+        "Группа А",
+        "Группа Б"
+      ]
+    },
+    {
+      "login": "student1",
+      "password": "111111",
+      "email": "a@mail.ru",
+      "phone": "79109292517",
+      "studentID": "25001111",
+      "role": "student",
+      "position": "Студент",
+      "name": "Иванов Егор Сергеевич",
+      "groups": [
+        "Группа А",
+        "Группа В"
+      ],
+      "group": "Группа А"
+    }
+  ],
+  "sections": [
+    {
+      "sectionId": 1,
+      "sectionName": "Секция борьбы",
+      "sectionGroups": [
+        "Группа А",
+        "Группа Б"
+      ]
+    },
+    {
+      "sectionId": 2,
+      "sectionName": "Секция плавания",
+      "sectionGroups": [
+        "Группа В"
+      ]
+    },
+    {
+      "sectionName": "ПАПАПАКУРИТь",
+      "sectionGroups": [
+        "А",
+        "И",
+        "ВРОТ"
+      ],
+      "sectionId": 3
+    },
+    {
+      "sectionName": "asdf",
+      "sectionGroups": [
+        "asdfasdf"
+      ],
+      "sectionId": 4
+    },
+    {
+      "sectionName": "Студенки",
+      "sectionGroups": [
+        "3"
+      ],
+      "sectionId": 5
+    },
+    {
+      "sectionName": "ДРАТЬСЯБУДЕШ",
+      "sectionGroups": [
+        "ОБОРОНЯТЬСЯ",
+        "БУДЕШ"
+      ],
+      "sectionId": 6
+    }
+  ],
+  "students": [
+    {
+      "id": 1,
+      "studentLogin": "student1",
+      "name": "Иванов Егор Сергеевич",
+      "memberships": [
+        {
+          "sectionId": 1,
+          "group": "Группа А"
+        },
+        {
+          "sectionId": 2,
+          "group": "Группа В"
+        },
+        {
+          "sectionId": 4,
+          "group": "asdfasdf"
+        },
+        {
+          "sectionId": 3,
+          "group": "А"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "studentLogin": "student2",
+      "name": "Кузнецова Мария",
+      "memberships": [
+        {
+          "sectionId": 2,
+          "group": "Группа В"
+        }
+      ]
+    }
+  ],
+  "schedule": {
+    "1": {
+      "Группа А": [
+        "2026-09-01",
+        "2026-09-03",
+        "2026-09-05",
+        "2026-09-11"
+      ],
+      "Группа Б": [
+        "2026-09-01",
+        "2026-09-03",
+        "2026-09-05",
+        "2026-09-11"
+      ]
+    },
+    "2": {
+      "Группа В": [
+        "2026-09-01",
+        "2026-09-03",
+        "2026-09-05"
+      ]
+    }
+  },
+  "attendance": {
+    "1": {
+      "1": {
+        "2026-02-05": "present",
+        "2026-02-12": "present",
+        "2026-02-10": "absent",
+        "2026-05-02": "present",
+        "2026-09-11": "present",
+        "2026-09-03": "absent",
+        "2026-09-05": "present",
+        "2026-09-01": "present"
+      },
+      "2": {
+        "2026-02-13": "present",
+        "2026-09-05": "present",
+        "2026-09-01": "present",
+        "2026-09-03": "absent"
+      }
+    },
+    "2": {
+      "1": {
+        "2026-02-05": "present"
+      },
+      "2": {
+        "2026-02-05": "present",
+        "2026-02-13": "present",
+        "2026-09-03": "present",
+        "2026-09-05": "absent",
+        "2026-09-01": "absent"
+      }
+    }
+  },
+  "events": [
+    {
+      "eventId": 1,
+      "type": "event",
+      "title": "Университетский турнир по волейболу",
+      "description": "Соревнование между командами факультетов, поддержка болельщиков приветствуется.",
+      "location": "Спортивный зал университета, 3-я Красноармейская",
+      "time": "15:00",
+      "date": "26.06.2026",
+      "authorId": "admin"
+    },
+    {
+      "eventId": 2,
+      "type": "announcement",
+      "title": "AAA",
+      "description": "asdfsadf",
+      "location": "2-я Красноармейская",
+      "time": "15:00",
+      "date": "27.06.2026",
+      "authorId": "admin"
+    },
+    {
+      "title": "Название",
+      "date": "2026-06-30",
+      "time": "23:10",
+      "location": "5я красноармейская",
+      "description": "фывафывафыва",
+      "authorId": "admin",
+      "eventId": 3
+    },
+    {
+      "title": "фуфуфу",
+      "date": "2026-06-29",
+      "time": "12:03",
+      "location": "уфуфуф",
+      "description": "фывафывафжоыва",
+      "coverImage": null,
+      "photos": [],
+      "authorId": "admin",
+      "eventId": 4
+    }
+  ],
+  "applications": [
+    {
+      "sectionId": 1,
+      "sectionName": "Секция борьбы",
+      "studentLogin": "student1",
+      "lastName": "Иванов",
+      "firstName": "Егор",
+      "patronymic": "Сергеевич",
+      "faculty": "",
+      "course": "",
+      "direction": "",
+      "experience": "",
+      "height": "",
+      "weight": "",
+      "achievements": "",
+      "motivation": "",
+      "status": "approved",
+      "id": 1,
+      "createdAt": "2026-06-30T22:02:18.425Z"
+    },
+    {
+      "sectionId": 2,
+      "sectionName": "Секция плавания",
+      "studentLogin": "student1",
+      "lastName": "Иванов",
+      "firstName": "Егор",
+      "patronymic": "Сергеевич",
+      "faculty": "",
+      "course": "",
+      "direction": "",
+      "experience": "",
+      "height": "",
+      "weight": "",
+      "achievements": "",
+      "motivation": "",
+      "status": "rejected",
+      "id": 2,
+      "createdAt": "2026-06-30T22:05:08.292Z"
+    },
+    {
+      "sectionId": 3,
+      "sectionName": "ПАПАПАКУРИТь",
+      "studentLogin": "student1",
+      "lastName": "Иванов",
+      "firstName": "Егор",
+      "patronymic": "Сергеевич",
+      "faculty": "",
+      "course": "",
+      "direction": "",
+      "experience": "",
+      "height": "",
+      "weight": "",
+      "achievements": "",
+      "motivation": "",
+      "status": "rejected",
+      "id": 3,
+      "createdAt": "2026-06-30T22:11:49.252Z"
+    },
+    {
+      "sectionId": 2,
+      "sectionName": "Секция плавания",
+      "studentLogin": "student1",
+      "lastName": "Иванов",
+      "firstName": "Егор",
+      "patronymic": "Сергеевич",
+      "faculty": "",
+      "course": "",
+      "direction": "",
+      "experience": "",
+      "height": "",
+      "weight": "",
+      "achievements": "",
+      "motivation": "",
+      "status": "approved",
+      "id": 4,
+      "createdAt": "2026-06-30T22:21:07.003Z"
+    },
+    {
+      "sectionId": 3,
+      "sectionName": "ПАПАПАКУРИТь",
+      "studentLogin": "student1",
+      "lastName": "Иванов",
+      "firstName": "Егор",
+      "patronymic": "Сергеевич",
+      "faculty": "422414",
+      "course": "124124",
+      "direction": "214124",
+      "experience": "124124",
+      "height": "214",
+      "weight": "12412412",
+      "achievements": "421214",
+      "motivation": "12124",
+      "status": "pending",
+      "id": 5,
+      "createdAt": "2026-06-30T23:07:51.243Z"
+    }
+  ]
+}
